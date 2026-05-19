@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "unity": {
+      "command": "python",
+      "args": ["D:\\unity-claude\\unity_mcp_http.py"],
+      "env": {
+        "UNITY_URL": "http://localhost:7234"
+      }
+    }
+  }
+}

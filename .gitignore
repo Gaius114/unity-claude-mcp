@@ -1,0 +1,63 @@
+# ============================================================
+# Unity-Claude MCP — repo ships plugin source + bridge + demo
+# project. Generated / host-specific / IDE stuff stays out.
+# ============================================================
+
+# ---- Python (bridge) ----
+__pycache__/
+*.pyc
+
+# ---- Unity generated (any depth) ----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Keep asset .meta even though many dirs are ignored
+!/[Aa]ssets/**/*.meta
+
+# ---- IDE / solution files ----
+.vs/
+.vsconfig
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---- Unity build artifacts / packages ----
+*.apk
+*.aab
+*.unitypackage
+*.app
+ExportedObj/
+/.gradle/
+crashlytics-build.properties
+sysinfo.txt
+
+# ---- Roslyn scripting DLLs: dropped in by user (license/size), not vendored ----
+UnityClaudeMCP/Plugins/Roslyn/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Project specific ----
+live.log
+*.log
+*.tmp
+_*.png
