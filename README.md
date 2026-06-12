@@ -36,6 +36,10 @@ Mappatura 1:1 con il tool Blender:
 unity-claude/
 ├── unity_mcp_http.py                 bridge MCP (stdio ↔ HTTP)
 ├── claude_desktop_config_example.json
+├── pipeline/                         pipeline Blender → Unity (FBX + texture + materiali)
+│   ├── README.md                     flusso completo e gotcha
+│   ├── blender_export_unity.py       export via addon Blender (:8765)
+│   └── BlenderPbrMaterialFix.cs      ← copia in Assets/Editor/ per i materiali
 └── UnityClaudeMCP/                   ← copia questa cartella in Assets/
     ├── Runtime/                      server, dispatcher, comandi (Editor + build)
     │   ├── ClaudeMcp.Runtime.asmdef
@@ -50,6 +54,14 @@ unity-claude/
         ├── ClaudeMcpWindow.cs
         └── CSharpEvaluator.cs
 ```
+
+## Pipeline Blender → Unity
+
+In [`pipeline/`](pipeline/README.md): porta un modello riggato da una sessione
+Blender aperta (addon [blender-claude-mcp](https://github.com/Gaius114/blender-claude-mcp),
+porta 8765) dentro Assets/ di Unity — FBX con sole ossa deformanti, texture
+estratte anche se impacchettate nel `.blend`, materiale URP/Lit creato e
+rimappato automaticamente. I due server coesistono (Blender :8765, Unity :7234).
 
 ## Installazione
 
